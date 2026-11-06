@@ -1,11 +1,13 @@
 # Aarush_first
+
 This is my first Git repository
 <br>
-Author: Aarush 
+Author: Aarush
 <br>
+
 <pre> Hey, I'm Aarush Chauhan! 👋
 
-🚀 Aspiring Software Developer | AI & Tech Enthusiast | Creative Builder
+🚀 Aspiring Software Developer | AI & Tech Enthusiast | Creative thinker and Builder | Curious by nature
 
 I'm a Computer Science and Information Technology student passionate about technology, software development, and exploring innovative ideas.
 
@@ -51,4 +53,4 @@ I'm particularly interested in:
 
 I'm always interested in exploring new ideas, collaborating on interesting projects, and learning from fellow developers.
 
-Keep Learning. Keep Building. Keep Innovating. 🚀</pre>
+Keep Learning. Keep Building. Keep Innovating. </pre>
