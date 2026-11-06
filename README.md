@@ -13,13 +13,13 @@ I believe in learning by building, experimenting with new technologies, and turn
 
 I'm particularly interested in:
 
-- 💻 Software Development & Web Technologies
-- 🤖 Artificial Intelligence & Machine Learning
-- 🎨 Creative Frontend Development & UI/UX
-- 🧩 Problem Solving & Logical Thinking
-- 🚀 Building Innovative and Meaningful Projects
+-  Software Development & Web Technologies
+-  Artificial Intelligence & Machine Learning
+-  Creative Frontend Development & UI/UX
+-  Problem Solving & Logical Thinking
+-  Building Innovative and Meaningful Projects
 
-🧠 My Mindset
+ My Mindset
 
 - Curious about how things work.
 - Always exploring new technologies and ideas.
@@ -27,7 +27,7 @@ I'm particularly interested in:
 - Enjoy experimenting, building, and solving problems.
 - Focused on turning knowledge into real-world applications.
 
-🛠️ Technologies & Tools
+ Technologies & Tools
 
 - HTML | CSS | JavaScript
 - React
@@ -35,7 +35,7 @@ I'm particularly interested in:
 - Git & GitHub
 - AI-powered development tools
 
-🎯 My Current Goals
+ My Current Goals
 
 - Strengthen my programming fundamentals.
 - Build creative and practical projects.
@@ -43,7 +43,7 @@ I'm particularly interested in:
 - Improve my problem-solving skills.
 - Grow as a developer through consistent learning and experimentation.
 
-💡 My Philosophy
+ My Philosophy
 
 "Don't just learn technology. Explore it, experiment with it, and build something meaningful."
 
