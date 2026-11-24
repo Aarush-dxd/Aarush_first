@@ -7,7 +7,7 @@ Author: Aarush
 
 <pre> Hey, I'm Aarush Chauhan! 👋
 
-🚀 Aspiring Software Developer | AI & Tech Enthusiast | Creative thinker and Builder | Curious by nature
+🚀 Aspiring Software Developer | AI Tools & Tech Enthusiast | Creative thinker and Builder | Curious by nature
 
 I'm a Computer Science and Information Technology student passionate about technology, software development, and exploring innovative ideas.
 
@@ -16,12 +16,13 @@ I believe in learning by building, experimenting with new technologies, and turn
 I'm particularly interested in:
 
 -  Software Development & Web Technologies
+-  Cybersecurity
 -  Artificial Intelligence & Machine Learning
 -  Creative Frontend Development & UI/UX
 -  Problem Solving & Logical Thinking
 -  Building Innovative and Meaningful Projects
 
- My Mindset
+ My Mindset:
 
 - Curious about how things work.
 - Always exploring new technologies and ideas.
