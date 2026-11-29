@@ -5,20 +5,21 @@ This is my first Git repository
 Author: Aarush
 <br>
 
-<pre> Hey, I'm Aarush Chauhan! 👋
+<pre> 
+ 
+ Hey, I'm Aarush Chauhan! 👋
 
 🚀 Aspiring Software Developer | AI Tools & Tech Enthusiast | Creative thinker and Builder | Curious by nature
 
 I'm a Computer Science and Information Technology student passionate about technology, software development, and exploring innovative ideas.
-
 I believe in learning by building, experimenting with new technologies, and turning ideas into practical projects.
 
 I'm particularly interested in:
 
 -  Software Development & Web Technologies
+-  UI/UX and Creative Frontend Development
 -  Cybersecurity
 -  Artificial Intelligence & Machine Learning
--  Creative Frontend Development & UI/UX
 -  Problem Solving & Logical Thinking
 -  Building Innovative and Meaningful Projects
 
@@ -34,13 +35,14 @@ I'm particularly interested in:
 
 - HTML | CSS | JavaScript
 - React
-- C | C++ (Learning)
+- C 
 - Git & GitHub
 - AI-powered development tools
 
  My Current Goals
 
 - Strengthen my programming fundamentals.
+- UI/UX Designer.
 - Build creative and practical projects.
 - Explore AI-powered applications.
 - Improve my problem-solving skills.
@@ -54,4 +56,5 @@ I'm particularly interested in:
 
 I'm always interested in exploring new ideas, collaborating on interesting projects, and learning from fellow developers.
 
-Keep Learning. Keep Building. Keep Innovating. </pre>
+Keep Learning. Keep Building. Keep Innovating.
+</pre>
