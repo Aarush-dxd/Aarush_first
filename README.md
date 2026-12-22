@@ -26,33 +26,32 @@ I'm particularly interested in:
 
  My Mindset:
 
-- Curious about how things work.
-- Always exploring new technologies and ideas.
-- Believe in continuous learning and improvement.
-- Enjoy experimenting, building, and solving problems.
-- Focused on turning knowledge into real-world applications.
+  Curious about how things work.
+  Always exploring new technologies and ideas.
+  Believe in continuous learning and improvement.
+  Enjoy experimenting, building, and solving problems.
+  Focused on turning knowledge into real-world applications.
  
 
- Technologies & Tools
+ Technologies & Tools:
 
-- HTML | CSS | JavaScript
-- React
-- C 
-- Git & GitHub
-- AI-powered development tools
+  HTML | CSS | JavaScript
+  React
+  C | C++
+  AI-powered development tools
  
 
- My Current Goals
+ My Current Goals:
 
-- Strengthen my programming fundamentals.
-- UI/UX Designer.
-- Build creative and practical projects.
-- Explore AI-powered applications.
-- Improve my problem-solving skills.
-- Grow as a developer through consistent learning and experimentation.
+  Strengthen my programming fundamentals.
+  UI/UX Designer.
+  Build creative and practical projects.
+  Explore AI-powered applications.
+  Improve my problem-solving skills.
+  Grow as a developer through consistent learning and experimentation.
  
 
- My Philosophy
+ My Philosophy:
 
 "Don't just learn technology. Explore it, experiment with it, and build something meaningful."
 
